@@ -28,7 +28,8 @@ export const About: React.FC = () => {
         <Reveal className="flex flex-col items-center text-center space-y-4 mb-12">
           <h2 className="text-3xl md:text-4xl font-bold">About Me</h2>
           <p className="text-lg text-muted-foreground max-w-2xl">
-            Software Engineering student at Universiti Kebangsaan Malaysia specializing in Multimedia System Development
+            Technology & Transformation Analyst at Deloitte Consulting SEA, with a Software Engineering background from
+            Universiti Kebangsaan Malaysia specializing in Multimedia System Development
           </p>
         </Reveal>
 
@@ -36,8 +37,8 @@ export const About: React.FC = () => {
           <Reveal className="space-y-4">
             <h3 className="text-2xl font-semibold">My Journey</h3>
             <p className="text-muted-foreground leading-relaxed">
-              I'm currently pursuing my Bachelor's degree in Software Engineering (Multimedia System Development)
-              with Honours at UKM, maintaining a CGPA of 3.56 and achieving Dean's List recognition for 3 out of 7 semesters.
+              I graduated with a Bachelor's degree in Software Engineering (Multimedia System Development) with Honours
+              from UKM, having maintained a CGPA of 3.56 and achieved Dean's List recognition for 3 out of 7 semesters.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               During my time at university, I served as Vice President of the Interaction Multimedia Club,

@@ -1,6 +1,6 @@
 # Muhammad Hazim - Portfolio Website
 
-Personal portfolio website for Muhammad Hazim bin Mohd Rizal, a Software Engineering student at Universiti Kebangsaan Malaysia specializing in Multimedia System Development. Built with React, TypeScript, Redux, and shadcn/ui components.
+Personal portfolio website for Muhammad Hazim bin Mohd Rizal, a Technology & Transformation Analyst at Deloitte Consulting SEA with a Software Engineering background from Universiti Kebangsaan Malaysia specializing in Multimedia System Development. Built with React, TypeScript, Redux, and shadcn/ui components.
 
 ## Features
 
